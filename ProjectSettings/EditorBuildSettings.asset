@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/SplashScreen.unity
+    guid: 4b600635e0e8b5a458e64bea192594e5
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: f5a86f4b80100384db0e8e165e9d4ef5
+  - enabled: 1
+    path: Assets/Scenes/ARFiguraScene.unity
+    guid: d42129b82e60ec2439ebc81096ae0ebd
+  - enabled: 1
+    path: Assets/Scenes/ARMarkerbase.unity
+    guid: 21efd83c5340a404384e32b388b34f19
+  - enabled: 1
+    path: Assets/Scenes/ListKatalog.unity
+    guid: f8dd02fff5c6bc745b757ffe5cb6c659
+  - enabled: 1
+    path: Assets/Scenes/DetailKatalog.unity
+    guid: 08a7eac014d04a244bfe80d0a7250ab2
+  - enabled: 1
+    path: Assets/Scenes/Kredit.unity
+    guid: 4f0fbd3420580254fb589e0ca687556d
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 756f032cdb507c040950c4b2949b8706, type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 7adbe9e440aea9a42ade8e2abf296f33, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 49a5be1fec312d747872eb7a8ea91cce, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 9d5a595d151a62b488b33f2bb3493ce0, type: 2}
